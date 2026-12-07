@@ -12,3 +12,8 @@ First release.
 - `scripts/init-workspace.py` (non-destructive by default) and `scripts/validate-kit.py`, standard library only.
 - Docs for the model, ICM alignment, authoring, and safety; three example request traces.
 - CC0-1.0 license.
+- Output style rules in `AGENTS.md`: simple Markdown for chat, runs, and artifacts; tables only when rows are compared, small and without sentences in cells; one idea per line so changes show as small diffs.
+- Conversation rules in `AGENTS.md`: answer first, one topic per reply, a numbered agenda when scope is broad, options with a recommendation for design choices.
+- Question and decision IDs: open questions are `Q<n>`, answered ones become `D<n>` in a new `## Decisions` section of `RUN.md`.
+- Collaboration in files: design and discovery topics live in `artifacts/topic-NN-<slug>.md`, with inline `> Human: …` comments.
+- The person working with the agent is called "the human" throughout, so "user" stays free for the users of the systems being designed.

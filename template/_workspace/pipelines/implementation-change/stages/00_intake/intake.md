@@ -6,7 +6,7 @@ Clarify the requested implementation change, boundaries, risks, and needed input
 
 ## Inputs
 
-- User request
+- Human's request
 - Files or links in active run `input/`
 - Nearest `AGENTS.md` and routing table
 - Known safety gates

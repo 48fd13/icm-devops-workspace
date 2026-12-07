@@ -12,7 +12,7 @@ Use to review a proposed implementation change for correctness, operational risk
 
 ## Stop gates
 
-Do not rewrite the PR unless the user asks. Ask before changing files, committing, pushing, or running risky commands.
+Do not rewrite the PR unless the human asks. Ask before changing files, committing, pushing, or running risky commands.
 
 ## Result
 

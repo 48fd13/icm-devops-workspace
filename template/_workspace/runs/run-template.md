@@ -29,7 +29,11 @@ Original request or task summary.
 
 ## Open questions
 
-- Questions that block or may change the plan.
+- Q1: run-level question; topic questions stay in their topic file.
+
+## Decisions
+
+- D1: <decision> (over <alternative>: <reason>)
 
 ## Artifacts
 
@@ -37,4 +41,4 @@ Original request or task summary.
 
 ## Notes
 
-- Decisions, links, and validation notes.
+- Links and validation notes.

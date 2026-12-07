@@ -30,7 +30,7 @@ Use during active impact. After recovery, use the incident-review workflow for c
 
 ## Operating rules
 
-- Urgency may shorten review cadence only when the user explicitly authorizes continuous non-mutating stages.
+- Urgency may shorten review cadence only when the human explicitly authorizes continuous non-mutating stages.
 - Every mitigation, rollback, failover, recovery, or external mutation still requires exact approval.
 - Preserve factual timestamps and separate facts, hypotheses, actions, and unknowns.
 - Never expose secrets or sensitive incident data in artifacts.

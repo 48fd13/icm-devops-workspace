@@ -25,7 +25,7 @@ A run is a folder under `_workspace/runs/active/` created before substantive wor
 
 ```text
 _workspace/runs/active/2026-10-02-rds-subnet-move/
-├── RUN.md       request, assumptions, plan, current step, open questions
+├── RUN.md       request, assumptions, plan, current step, questions, decisions
 ├── input/       material you supplied
 ├── stages/      pipeline stage handoffs (01_discovery.md, 02_plan.md, ...)
 ├── artifacts/   working material and deliverables under review
@@ -33,6 +33,8 @@ _workspace/runs/active/2026-10-02-rds-subnet-move/
 ```
 
 Because the state is on disk, a session can end and resume without losing anything, two runs can be in flight at once, and every decision has a record.
+
+All output, in chat and in files, follows the simple Markdown rules in `AGENTS.md`: lists over tables, tables only for comparisons, one idea per line. The same idea keeps the chat short. The agent answers first, covers one topic per reply, and lists a numbered agenda for you to pick from when the scope is broad. For a design choice it lists the viable options with their trade-offs and recommends one. Each open question gets an ID (`Q3`); once you answer it, it becomes a decision (`D3`) in `RUN.md`, and later replies refer to `D3` instead of repeating it. For design and discovery work, each topic gets its own file in the run's `artifacts/`. You comment inline with `> Human: …`, tell the agent the file is ready, and it folds your comments into the content and replies in a few lines.
 
 ## 4. Pipelines stop between stages
 

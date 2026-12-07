@@ -8,7 +8,7 @@ Apply the approved scoped change without performing external mutations or hidden
 
 - Approved `_workspace/runs/active/<run-slug>/stages/02_plan.md`
 - Relevant source/config/script/docs files
-- User approval notes, if any
+- Human approval notes, if any
 
 ## Do NOT load
 

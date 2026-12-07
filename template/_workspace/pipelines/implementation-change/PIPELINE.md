@@ -35,5 +35,5 @@ Use for staged changes to repository files: code, automation, configuration, CI/
 - Prefer read-only discovery before editing.
 - Keep scope tight; do not expand a small change into a redesign without approval.
 - Do not install dependencies, push, publish, deploy, mutate infrastructure, or change secrets/auth/billing without explicit approval.
-- Treat Terraform/OpenTofu apply/import/state changes, Kubernetes/Helm mutations, cloud mutations, and production/shared environment changes as out of scope unless the user explicitly approves a separate gated operation.
+- Treat Terraform/OpenTofu apply/import/state changes, Kubernetes/Helm mutations, cloud mutations, and production/shared environment changes as out of scope unless the human explicitly approves a separate gated operation.
 - Follow `AGENTS.md` for finish and archive; the finalize stage declares what is promoted.

@@ -42,4 +42,4 @@ A finished run stays in `active/` until you archive it, so it is easy to find wh
 
 ## `RUN.md`
 
-Copy `_workspace/runs/run-template.md`. It records the process type, start and finish dates, route, request, assumptions, plan, current step, expected artifacts, open questions, promoted artifact paths, and notes. The agent updates it before substantive work, so the file always says what is happening and why.
+Copy `_workspace/runs/run-template.md`. It records the process type, start and finish dates, route, request, assumptions, plan, current step, expected artifacts, open questions (`Q1`, `Q2`, …), decisions (`D1`, `D2`, …), promoted artifact paths, and notes. An answered question moves to `## Decisions` under the same number; a changed decision overwrites its line. The agent updates it before substantive work, so the file always says what is happening and why.

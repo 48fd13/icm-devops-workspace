@@ -1,6 +1,6 @@
 # Handoff Workflow
 
-Use when the user asks to hand off, preserve state, or continue later.
+Use when the human asks to hand off, preserve state, or continue later.
 
 ## Process
 

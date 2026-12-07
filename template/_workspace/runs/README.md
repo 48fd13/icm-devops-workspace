@@ -13,9 +13,9 @@ A run's process is `task`, `workflow`, or `pipeline`. All runs use `input/`, `ar
 - Put approved final content in `final/` only on explicit finish.
 - Treat human edits in `stages/` and `artifacts/` as authoritative input to later stages.
 
-Use a run for work, changes, reviews, plans, validations, and handoffs unless the user explicitly says to skip run state.
+Use a run for work, changes, reviews, plans, validations, and handoffs unless the human explicitly says to skip run state.
 
-Runs stay in `active/` through drafting and review. Explicit finish writes the approved result under run `final/`; the run itself is the record. Finish then promotes only what the process declares, or what the user approves when the process declares nothing. Archiving is a separate explicit transition that moves the whole run folder, unchanged, to `archive/`.
+Runs stay in `active/` through drafting and review. Explicit finish writes the approved result under run `final/`; the run itself is the record. Finish then promotes only what the process declares, or what the human approves when the process declares nothing. Archiving is a separate explicit transition that moves the whole run folder, unchanged, to `archive/`.
 
 Promotion destinations, used only when declared or approved:
 

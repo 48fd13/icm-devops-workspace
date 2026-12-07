@@ -55,6 +55,8 @@ For anything beyond a direct answer, the agent creates `_workspace/runs/active/<
 
 Open the handoff or artifact, edit it if it is wrong, and tell the agent to continue. Your edits are authoritative input to the next stage.
 
+For design and discovery work, discuss in files instead of the chat. The agent keeps each topic in `artifacts/topic-NN-<slug>.md`. Add comments as `> Human: …`, then say "topic-03 is ready". The agent resolves your comments in the file, records answered questions as decisions in `RUN.md`, and replies in two or three lines.
+
 When the work is done, say so explicitly ("finish the run"). The agent writes the approved result to `final/` and applies only the promotions the process declares, for example a change packet to `_workspace/artifacts/` or follow-ups to the backlog. For a standalone workflow it asks you first. The run stays in `active/` until you ask to archive it.
 
 Working with a team? See [Using the kit as a team](team-use.md) for what to share, what to keep private, and how to evolve the kit together.
